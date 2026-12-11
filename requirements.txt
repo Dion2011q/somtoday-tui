@@ -1,0 +1,2 @@
+textual>=1.0
+icalendar>=5.0
